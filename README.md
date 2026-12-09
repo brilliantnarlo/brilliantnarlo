@@ -6,7 +6,7 @@ Conceptual development: December 8, 2026
 ---
 Research fields: Artificial intelligence, cybersecurity, adversarial game theory and dynamic systems.
 
-Status: Preliminary theoretical framework, developed with AI assistance.
+Status: Preliminary theoretical framework.
 
 Research objective
 
